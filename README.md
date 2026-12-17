@@ -163,8 +163,8 @@ python run_demo.py
 
 ## Team
 
-* **Team Name:** `[Your Team Name]`
-* **Members:** `[Member 1]`, `[Member 2]`, `[Member 3]`, `[Member 4]`
+* **Team Name:** `Bounty Coders`
+* **Members:** `Prasanna Kollu`, `Vishnu Mirapa`, `Pareddy Ishanth Reddy`, ` Mitul Saraswat`
 * **Institution:** Woxsen University, Hyderabad
 
 ---
