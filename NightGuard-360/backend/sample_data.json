@@ -1,0 +1,365 @@
+{
+  "corridors": {
+    "hyderabad_nh44": {
+      "id": "hyderabad_nh44",
+      "name": "Hyderabad \u2014 NH-44 & Outer Ring Road Night Corridor",
+      "mode": "truck",
+      "center": [
+        17.4485,
+        78.3908
+      ],
+      "zoom": 12,
+      "fastest_route": {
+        "name": "NH-44 Express Direct (Unlit Bypass Stretch)",
+        "eta_min": 34,
+        "distance_km": 28.4,
+        "safety_score": 41,
+        "hazards_count": 6,
+        "coords": [
+          [
+            17.385,
+            78.342
+          ],
+          [
+            17.412,
+            78.361
+          ],
+          [
+            17.439,
+            78.378
+          ],
+          [
+            17.468,
+            78.399
+          ],
+          [
+            17.498,
+            78.421
+          ],
+          [
+            17.526,
+            78.445
+          ]
+        ]
+      },
+      "safest_route": {
+        "name": "ORR Lit Service Corridor + Smart Beacon Route",
+        "eta_min": 39,
+        "distance_km": 31.2,
+        "safety_score": 92,
+        "hazards_count": 1,
+        "coords": [
+          [
+            17.385,
+            78.342
+          ],
+          [
+            17.398,
+            78.382
+          ],
+          [
+            17.425,
+            78.419
+          ],
+          [
+            17.459,
+            78.442
+          ],
+          [
+            17.494,
+            78.451
+          ],
+          [
+            17.526,
+            78.445
+          ]
+        ]
+      },
+      "hazards": [
+        {
+          "id": "HZ-101",
+          "lat": 17.412,
+          "lng": 78.361,
+          "type": "High-Beam Glare",
+          "severity": "Critical",
+          "visibility_score": 24,
+          "sensor_mode": "THERMAL + RADAR",
+          "vehicle": "Heavy Truck",
+          "reports": 19,
+          "note": "Zero median glare barrier; blinding oncoming highway traffic.",
+          "fix": "Install anti-glare median louvers & reflective cat-eyes"
+        },
+        {
+          "id": "HZ-102",
+          "lat": 17.439,
+          "lng": 78.378,
+          "type": "Stray Cattle / Pedestrian",
+          "severity": "Critical",
+          "visibility_score": 18,
+          "sensor_mode": "THERMAL + RADAR",
+          "vehicle": "Passenger Car",
+          "reports": 14,
+          "note": "Frequent unmarked village crossing with dead streetlamps.",
+          "fix": "Restore 12 LED streetlamps + thermal pedestrian beacon"
+        },
+        {
+          "id": "HZ-103",
+          "lat": 17.468,
+          "lng": 78.399,
+          "type": "Poor Street Lighting",
+          "severity": "High",
+          "visibility_score": 31,
+          "sensor_mode": "THERMAL",
+          "vehicle": "Heavy Truck",
+          "reports": 23,
+          "note": "1.8 km pitch-dark curve near industrial exit.",
+          "fix": "Deploy solar high-mast lighting & rumble strips"
+        },
+        {
+          "id": "HZ-104",
+          "lat": 17.498,
+          "lng": 78.421,
+          "type": "Unmarked Road Obstacle",
+          "severity": "High",
+          "visibility_score": 29,
+          "sensor_mode": "RADAR",
+          "vehicle": "Heavy Truck",
+          "reports": 11,
+          "note": "Parked unlit lorries on highway shoulder.",
+          "fix": "Designate illuminated lay-by & hazard reflectors"
+        },
+        {
+          "id": "HZ-105",
+          "lat": 17.425,
+          "lng": 78.419,
+          "type": "Moderate Haze",
+          "severity": "Medium",
+          "visibility_score": 68,
+          "sensor_mode": "RGB + ASSIST",
+          "vehicle": "Passenger Car",
+          "reports": 4,
+          "note": "Light mist near lake bridge after midnight.",
+          "fix": "Routine reflector cleaning"
+        }
+      ]
+    },
+    "delhi_smog": {
+      "id": "delhi_smog",
+      "name": "Delhi-NCR \u2014 Severe Winter Smog & Fog Belt",
+      "mode": "car",
+      "center": [
+        28.58,
+        77.26
+      ],
+      "zoom": 12,
+      "fastest_route": {
+        "name": "Ring Road \u2014 Yamuna Fog Pocket",
+        "eta_min": 29,
+        "distance_km": 19.6,
+        "safety_score": 33,
+        "hazards_count": 5,
+        "coords": [
+          [
+            28.532,
+            77.205
+          ],
+          [
+            28.556,
+            77.232
+          ],
+          [
+            28.581,
+            77.258
+          ],
+          [
+            28.609,
+            77.281
+          ],
+          [
+            28.634,
+            77.304
+          ]
+        ]
+      },
+      "safest_route": {
+        "name": "Elevated Arterial Corridor (Smart Fog Beacons)",
+        "eta_min": 35,
+        "distance_km": 22.1,
+        "safety_score": 86,
+        "hazards_count": 1,
+        "coords": [
+          [
+            28.532,
+            77.205
+          ],
+          [
+            28.562,
+            77.198
+          ],
+          [
+            28.598,
+            77.221
+          ],
+          [
+            28.625,
+            77.259
+          ],
+          [
+            28.634,
+            77.304
+          ]
+        ]
+      },
+      "hazards": [
+        {
+          "id": "HZ-201",
+          "lat": 28.556,
+          "lng": 77.232,
+          "type": "Dense Smog (<20m Vis)",
+          "severity": "Critical",
+          "visibility_score": 14,
+          "sensor_mode": "RADAR PRIMARY",
+          "vehicle": "Passenger Car",
+          "reports": 34,
+          "note": "AQI 460+ smog wall; optical cameras blind beyond 12m.",
+          "fix": "Activate amber synchronized fog-guide strobes"
+        },
+        {
+          "id": "HZ-202",
+          "lat": 28.581,
+          "lng": 77.258,
+          "type": "Pedestrian / Cyclist in Fog",
+          "severity": "Critical",
+          "visibility_score": 19,
+          "sensor_mode": "THERMAL + RADAR",
+          "vehicle": "Passenger Car",
+          "reports": 17,
+          "note": "Early morning commuters crossing unlit flyover ramp.",
+          "fix": "Illuminated crosswalk + thermal warning gantry"
+        },
+        {
+          "id": "HZ-203",
+          "lat": 28.609,
+          "lng": 77.281,
+          "type": "High-Beam Glare + Smog Scatter",
+          "severity": "High",
+          "visibility_score": 22,
+          "sensor_mode": "THERMAL + RADAR",
+          "vehicle": "Passenger Car",
+          "reports": 21,
+          "note": "Backscatter glare from white LED high-beams in thick smog.",
+          "fix": "Enforce low-beam yellow fog zone signage"
+        }
+      ]
+    },
+    "vande_bharat_rail": {
+      "id": "vande_bharat_rail",
+      "name": "Vande Bharat Express \u2014 Delhi\u2013Agra Dense Fog Rail Corridor",
+      "mode": "train",
+      "center": [
+        27.82,
+        77.65
+      ],
+      "zoom": 9,
+      "fastest_route": {
+        "name": "Mainline Track 1 (High-Speed 160 km/h Fog Zone)",
+        "eta_min": 95,
+        "distance_km": 188.0,
+        "safety_score": 48,
+        "hazards_count": 4,
+        "coords": [
+          [
+            28.588,
+            77.251
+          ],
+          [
+            28.25,
+            77.38
+          ],
+          [
+            27.91,
+            77.56
+          ],
+          [
+            27.58,
+            77.71
+          ],
+          [
+            27.195,
+            78.008
+          ]
+        ]
+      },
+      "safest_route": {
+        "name": "Radar-Guided Fog Speed Profile (Adaptive Block Control)",
+        "eta_min": 106,
+        "distance_km": 188.0,
+        "safety_score": 95,
+        "hazards_count": 0,
+        "coords": [
+          [
+            28.588,
+            77.251
+          ],
+          [
+            28.255,
+            77.392
+          ],
+          [
+            27.915,
+            77.572
+          ],
+          [
+            27.585,
+            77.722
+          ],
+          [
+            27.195,
+            78.008
+          ]
+        ]
+      },
+      "hazards": [
+        {
+          "id": "HZ-301",
+          "lat": 28.25,
+          "lng": 77.38,
+          "type": "Rail Fog Wall (<40m Vis)",
+          "severity": "Critical",
+          "visibility_score": 11,
+          "sensor_mode": "77GHz RADAR + LWIR",
+          "vehicle": "Vande Bharat Rail",
+          "reports": 28,
+          "note": "Zero-visibility agricultural river fog blocking signal sightline.",
+          "fix": "Install trackside radar reflector beacons & fog pass relay"
+        },
+        {
+          "id": "HZ-302",
+          "lat": 27.91,
+          "lng": 77.56,
+          "type": "Cattle / Track Intrusion",
+          "severity": "Critical",
+          "visibility_score": 16,
+          "sensor_mode": "LWIR THERMAL + RADAR",
+          "vehicle": "Vande Bharat Rail",
+          "reports": 15,
+          "note": "Unfenced rural track stretch with frequent cattle crossings at night.",
+          "fix": "Prioritize perimeter fencing + automated trackside siren"
+        },
+        {
+          "id": "HZ-303",
+          "lat": 27.58,
+          "lng": 77.71,
+          "type": "Unmanned Crossing Vehicle",
+          "severity": "High",
+          "visibility_score": 25,
+          "sensor_mode": "77GHz RADAR",
+          "vehicle": "Vande Bharat Rail",
+          "reports": 9,
+          "note": "Tractor stalling near level crossing during low-visibility mist.",
+          "fix": "Deploy automated radar obstruction detector linked to loco cab"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NightGuard-360 — WoxHack Pitch Presentation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background: radial-gradient(circle at 20% 15%, #0f1f3d 0%, #050914 60%, #02050b 100%);
+      color: #f8fafc;
+      font-family: 'Inter', system-ui, sans-serif;
+      overflow: hidden;
+    }
+    .slide { display: none; height: 100vh; width: 100vw; padding: 3.5rem 5rem; }
+    .slide.active { display: flex; flex-direction: column; justify-content: space-between; animation: fadeIn 0.3s ease; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    .glass { background: rgba(15, 23, 42, 0.72); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 20px; backdrop-filter: blur(14px); }
+  </style>
+</head>
+<body>
+
+  <!-- SLIDE 1 -->
+  <section class="slide active">
+    <div class="flex justify-between items-center text-xs font-mono text-cyan-300">
+      <span>WOXHACK 2026 • SYNTA[X] CLUB • WOXSEN UNIVERSITY</span>
+      <span>PROBLEM STATEMENT 3.5 — NIGHT-TIME TRANSPORTATION SAFETY</span>
+    </div>
+    <div class="max-w-4xl space-y-6">
+      <span class="px-4 py-1.5 rounded-full text-xs font-bold tracking-wider bg-cyan-500/20 text-cyan-300 border border-cyan-400/40">RETROFIT, NOT REPLACE</span>
+      <h1 class="text-6xl font-black tracking-tight leading-tight">
+        NightGuard-<span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-teal-300 to-amber-300">360</span>
+      </h1>
+      <p class="text-2xl text-slate-300 leading-relaxed">
+        Plug-and-Play Multi-Sensor Retrofit Dashcam (<strong>RGB + LWIR Thermal + 77 GHz Radar</strong>) &amp; Crowd-Sourced Visibility-Risk Platform for Cars, Trucks, and High-Speed Rail.
+      </p>
+      <div class="flex gap-4 pt-2">
+        <div class="glass px-5 py-3 text-sm"><strong class="text-cyan-300">Zero OEM Replacement</strong><div class="text-xs text-slate-400">Mounts on any existing windshield + 12V/USB-C</div></div>
+        <div class="glass px-5 py-3 text-sm"><strong class="text-amber-300">Auto-Switch Vision</strong><div class="text-xs text-slate-400">RGB → Thermal + Radar on glare, fog &amp; dark</div></div>
+        <div class="glass px-5 py-3 text-sm"><strong class="text-teal-300">Edge-to-Cloud Map</strong><div class="text-xs text-slate-400">Safer routes + authority infra action queue</div></div>
+      </div>
+    </div>
+    <div class="flex justify-between text-xs text-slate-400">
+      <span>Press <strong>→</strong> / <strong>←</strong> Arrow Keys to Navigate Slides</span>
+      <span>Slide 1 / 7</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 2 -->
+  <section class="slide">
+    <div class="text-xs font-mono text-red-400 uppercase tracking-widest">01 — THE PROBLEM</div>
+    <div class="space-y-6">
+      <h2 class="text-4xl font-extrabold">When Visibility Fails, Standard Headlights &amp; Dashcams Go Blind</h2>
+      <div class="grid grid-cols-3 gap-6">
+        <div class="glass p-6 border-t-4 border-red-500 space-y-2">
+          <div class="text-lg font-bold text-red-300">Unlit Highways &amp; High-Beam Glare</div>
+          <p class="text-sm text-slate-300">Night-time trucks and cars on NH-44 face dead streetlights, blinding oncoming LED beams, parked unlit lorries, pedestrians, and stray cattle.</p>
+        </div>
+        <div class="glass p-6 border-t-4 border-amber-400 space-y-2">
+          <div class="text-lg font-bold text-amber-300">Severe Urban Smog (Delhi-NCR)</div>
+          <p class="text-sm text-slate-300">Winter smog walls slash optical visibility below 15–20 meters, triggering multi-vehicle pileups and commuter fatalities.</p>
+        </div>
+        <div class="glass p-6 border-t-4 border-cyan-400 space-y-2">
+          <div class="text-lg font-bold text-cyan-300">High-Speed Rail Fog (Vande Bharat)</div>
+          <p class="text-sm text-slate-300">Dense agricultural fog forces high-speed trains to crawl or risk track intrusions because optical cameras cannot penetrate fog at 160 km/h.</p>
+        </div>
+      </div>
+      <div class="glass p-5 text-sm text-slate-200">
+        <strong class="text-amber-300">The Adoption Gap:</strong> Factory ADAS only exists in new ₹20L+ vehicles—leaving 98% of India's existing cars, lorries, and locomotives unprotected.
+      </div>
+    </div>
+    <div class="flex justify-between text-xs text-slate-400"><span>NightGuard-360 • WoxHack PS 3.5</span><span>Slide 2 / 7</span></div>
+  </section>
+
+  <!-- SLIDE 3 -->
+  <section class="slide">
+    <div class="text-xs font-mono text-cyan-300 uppercase tracking-widest">02 — OUR SOLUTION: RETROFIT, NOT REPLACE</div>
+    <div class="grid grid-cols-2 gap-8 items-center">
+      <div class="space-y-5">
+        <h2 class="text-4xl font-extrabold leading-tight">Upgrading Every Existing Vehicle in Under 2 Minutes</h2>
+        <ul class="space-y-3 text-base text-slate-200">
+          <li>• <strong>Plug-and-Play Installation:</strong> Attaches to any existing windshield just like a standard aftermarket dashcam; plugs into a 12V/24V/USB-C power supply.</li>
+          <li>• <strong>Smart Auto-Switch Engine:</strong> Optical RGB continuously scores darkness, glare %, and fog haze. The instant visibility drops, it engages <strong>Thermal + 77 GHz Radar Fusion</strong>.</li>
+          <li>• <strong>Instant Cabin Caution Alarm &amp; Light:</strong> Fires visual LED strobe + audible warning tuned dynamically to vehicle braking distance.</li>
+          <li>• <strong>100% Offline Edge Safety:</strong> Zero internet needed for collision alerts; lightweight GPS pings sync asynchronously to build live city/rail risk maps.</li>
+        </ul>
+      </div>
+      <div class="glass p-6 space-y-4">
+        <h3 class="text-lg font-bold text-teal-300">Why Both Thermal + Radar Matter</h3>
+        <div class="p-4 rounded-xl bg-amber-500/10 border border-amber-400/30">
+          <div class="font-bold text-amber-300">LWIR Thermal Imaging (8–14 µm)</div>
+          <div class="text-xs text-slate-300 mt-1">Completely immune to pitch darkness &amp; oncoming high-beam glare. Instantly isolates 37°C pedestrians and stray cattle from cold asphalt.</div>
+        </div>
+        <div class="p-4 rounded-xl bg-teal-500/10 border border-teal-400/30">
+          <div class="font-bold text-teal-300">77 GHz mmWave FMCW Radar</div>
+          <div class="text-xs text-slate-300 mt-1">Penetrates thick Delhi smog &amp; winter rail fog where optical &amp; thermal attenuate, delivering ±0.2m distance and exact Time-to-Collision (TTC).</div>
+        </div>
+      </div>
+    </div>
+    <div class="flex justify-between text-xs text-slate-400"><span>NightGuard-360 • WoxHack PS 3.5</span><span>Slide 3 / 7</span></div>
+  </section>
+
+  <!-- SLIDE 4 -->
+  <section class="slide">
+    <div class="text-xs font-mono text-teal-300 uppercase tracking-widest">03 — EDGE-TO-CLOUD ARCHITECTURE</div>
+    <div class="space-y-6">
+      <h2 class="text-4xl font-extrabold">From Individual Vehicle Protection to City-Wide Safety Intelligence</h2>
+      <div class="grid grid-cols-3 gap-5 text-sm">
+        <div class="glass p-6 space-y-3">
+          <div class="text-xs font-mono text-cyan-300">LAYER 1: IN-VEHICLE EDGE UNIT</div>
+          <div class="text-xl font-bold">Adaptive Sensor Fusion</div>
+          <p class="text-slate-300">OpenCV / NPU evaluates luminance, glare spikes, and fog contrast at 30 FPS → auto-switches to Thermal + Radar → triggers Cabin Caution LED &amp; Alarm (&lt;25ms).</p>
+        </div>
+        <div class="glass p-6 space-y-3">
+          <div class="text-xs font-mono text-amber-300">LAYER 2: DYNAMIC RISK MAP</div>
+          <div class="text-xl font-bold">Crowd-Sourced Hazard Grid</div>
+          <p class="text-slate-300">Every low-visibility switch logs a 300-byte geo-tagged ping. Aggregates glare zones, dead streetlights, fog walls, and crossings onto a live map.</p>
+        </div>
+        <div class="glass p-6 space-y-3">
+          <div class="text-xs font-mono text-teal-300">LAYER 3: ACTIONABLE OUTPUTS</div>
+          <div class="text-xl font-bold">Safe Routes &amp; Infra Queue</div>
+          <p class="text-slate-300">Guides drivers onto better-lit safer routes (+5 min for +50% safety score) and exports prioritized repair queues for NHAI, Municipal &amp; Railways.</p>
+        </div>
+      </div>
+    </div>
+    <div class="flex justify-between text-xs text-slate-400"><span>NightGuard-360 • WoxHack PS 3.5</span><span>Slide 4 / 7</span></div>
+  </section>
+
+  <!-- SLIDE 5 -->
+  <section class="slide">
+    <div class="text-xs font-mono text-amber-300 uppercase tracking-widest">04 — MULTI-SECTOR SCALABILITY &amp; TIERED ECONOMICS</div>
+    <div class="space-y-6">
+      <h2 class="text-4xl font-extrabold">One Platform, Three High-Impact Indian Transport Sectors</h2>
+      <div class="grid grid-cols-3 gap-6">
+        <div class="glass p-6 space-y-2">
+          <div class="text-xs font-bold text-cyan-300">TIER 1 — ~₹10,900 AT SCALE</div>
+          <div class="text-xl font-bold">Existing Passenger Cars</div>
+          <div class="text-xs text-slate-400">45m Caution / 22m Critical • 12V/USB-C</div>
+          <p class="text-sm text-slate-300 pt-2">Protects daily commuters in Delhi-NCR smog and dimly lit urban ring roads with zero factory wiring.</p>
+        </div>
+        <div class="glass p-6 space-y-2">
+          <div class="text-xs font-bold text-amber-300">TIER 1/2 — COMMERCIAL FLEETS</div>
+          <div class="text-xl font-bold">Night Trucks &amp; Lorries</div>
+          <div class="text-xs text-slate-400">110m Caution / 55m Critical • 24V Cabin Port</div>
+          <p class="text-sm text-slate-300 pt-2">Cuts highway night collisions on NH-44, lowers fleet insurance premiums, and auto-maps broken highway lighting.</p>
+        </div>
+        <div class="glass p-6 space-y-2">
+          <div class="text-xs font-bold text-teal-300">TIER 2 — ~₹19,500 LOCO POD</div>
+          <div class="text-xl font-bold">Vande Bharat &amp; Railways</div>
+          <div class="text-xs text-slate-400">850m Caution / 450m Critical • 110V DC Bus</div>
+          <p class="text-sm text-slate-300 pt-2">Nose-mounted LWIR + Long-Range 77 GHz Radar pod detects cattle/obstacles through zero-visibility fog corridors.</p>
+        </div>
+      </div>
+    </div>
+    <div class="flex justify-between text-xs text-slate-400"><span>NightGuard-360 • WoxHack PS 3.5</span><span>Slide 5 / 7</span></div>
+  </section>
+
+  <!-- SLIDE 6 -->
+  <section class="slide">
+    <div class="text-xs font-mono text-emerald-300 uppercase tracking-widest">05 — LIVE PROTOTYPE DEMONSTRATION</div>
+    <div class="space-y-6">
+      <h2 class="text-4xl font-extrabold">What We Will Demo Live Right Now</h2>
+      <div class="grid grid-cols-2 gap-5 text-sm">
+        <div class="glass p-5 flex gap-4 items-start">
+          <div class="w-9 h-9 rounded-lg bg-cyan-500/20 text-cyan-300 font-black flex items-center justify-center shrink-0">1</div>
+          <div><div class="font-bold text-base">3D Windshield Retrofit Hardware (Exploded View)</div><p class="text-slate-300 mt-1">Interactive 3D Three.js model showing windshield mount, RGB, LWIR Germanium lens, 77 GHz gold radar array, Edge NPU, and 12V plug-and-play cable.</p></div>
+        </div>
+        <div class="glass p-5 flex gap-4 items-start">
+          <div class="w-9 h-9 rounded-lg bg-amber-500/20 text-amber-300 font-black flex items-center justify-center shrink-0">2</div>
+          <div><div class="font-bold text-base">3D Multi-Sensor Road &amp; Vande Bharat Simulator</div><p class="text-slate-300 mt-1">Watch automatic RGB → Thermal + Radar switching under Delhi smog, NH-44 glare, and rail fog with live obstacle lock &amp; cabin caution alarm.</p></div>
+        </div>
+        <div class="glass p-5 flex gap-4 items-start">
+          <div class="w-9 h-9 rounded-lg bg-red-500/20 text-red-300 font-black flex items-center justify-center shrink-0">3</div>
+          <div><div class="font-bold text-base">Live Laptop Webcam Flashlight Glare Test</div><p class="text-slate-300 mt-1">Real-time CV glare &amp; darkness detection triggering Ironbow Thermal + Radar PPI scope and pushing a live alert to our map.</p></div>
+        </div>
+        <div class="glass p-5 flex gap-4 items-start">
+          <div class="w-9 h-9 rounded-lg bg-teal-500/20 text-teal-300 font-black flex items-center justify-center shrink-0">4</div>
+          <div><div class="font-bold text-base">Dynamic Visibility-Risk Map &amp; Authority CSV</div><p class="text-slate-300 mt-1">Leaflet risk corridors, Fastest vs. Safest Route comparison, and auto-prioritized infrastructure repair export.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="flex justify-between text-xs text-slate-400"><span>NightGuard-360 • WoxHack PS 3.5</span><span>Slide 6 / 7</span></div>
+  </section>
+
+  <!-- SLIDE 7 -->
+  <section class="slide">
+    <div class="text-xs font-mono text-cyan-300 uppercase tracking-widest">06 — SUMMARY &amp; THANK YOU</div>
+    <div class="text-center max-w-3xl mx-auto space-y-6">
+      <h2 class="text-5xl font-black">Safer Nights for Every Existing Vehicle on India's Roads &amp; Rails</h2>
+      <p class="text-xl text-slate-300">Plug-and-Play Multi-Sensor Hardware + Edge AI Auto-Switch + Crowd-Sourced Risk Intelligence</p>
+      <div class="glass p-6 inline-block text-left text-sm space-y-1">
+        <div><strong class="text-cyan-300">Tech Stack:</strong> Python (FastAPI, OpenCV, NumPy) • Three.js 3D • HTML5 Canvas CV • Leaflet.js • Chart.js • Web Audio API</div>
+        <div><strong class="text-teal-300">Ready for Questions &amp; Live Prototype Walkthrough!</strong></div>
+      </div>
+    </div>
+    <div class="flex justify-between text-xs text-slate-400"><span>WoxHack — SYNTA[X] Club, Woxsen University</span><span>Slide 7 / 7</span></div>
+  </section>
+
+  <script>
+    const slides = document.querySelectorAll('.slide');
+    let idx = 0;
+    function show(n) {
+      slides[idx].classList.remove('active');
+      idx = (n + slides.length) % slides.length;
+      slides[idx].classList.add('active');
+    }
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'Enter') show(idx + 1);
+      if (e.key === 'ArrowLeft') show(idx - 1);
+    });
+    document.addEventListener('click', () => show(idx + 1));
+  </script>
+</body>
+</html>
